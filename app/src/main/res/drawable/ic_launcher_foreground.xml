@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer branding circle background -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,24 A30,30 0 1 1 53.99,24 Z" />
+        
+    <!-- Interior Neural/Cyclone Concept representing organized brain dumping -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M54,34 C43,34 39,43 39,54 C39,63 45,71 54,71 C63,71 69,63 69,54 C69,43 65,34 54,34 Z M54,64 C48.48,64 44,59.52 44,54 C44,48.48 48.48,44 54,44 C59.52,44 64,48.48 64,54 C64,59.52 59.52,64 54,64 Z" />
+
+    <!-- Core Lightning spark of Gemini AI integration -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,41 L47,53 L53,53 L50,67 L61,53 L54,53 Z" />
+</vector>
